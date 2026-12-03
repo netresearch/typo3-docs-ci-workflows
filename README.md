@@ -43,21 +43,21 @@ on:
 
 jobs:
   tests:
-    uses: netresearch/typo3-docs-ci-workflows/.github/workflows/php-tests.yml@main
+    uses: lufox-digital/typo3-docs-ci-workflows/.github/workflows/php-tests.yml@main
     with:
       php-versions: '["8.2", "8.3", "8.4"]'
       test-unit-command: 'make test-unit'
 
   quality:
-    uses: netresearch/typo3-docs-ci-workflows/.github/workflows/php-quality.yml@main
+    uses: lufox-digital/typo3-docs-ci-workflows/.github/workflows/php-quality.yml@main
     with:
       php-version: '8.2'
 
   backport:
-    uses: netresearch/typo3-docs-ci-workflows/.github/workflows/backport.yml@main
+    uses: lufox-digital/typo3-docs-ci-workflows/.github/workflows/backport.yml@main
 
   docs:
-    uses: netresearch/typo3-docs-ci-workflows/.github/workflows/docs-render.yml@main
+    uses: lufox-digital/typo3-docs-ci-workflows/.github/workflows/docs-render.yml@main
 ```
 
 ### Inputs
