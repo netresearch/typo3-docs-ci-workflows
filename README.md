@@ -79,7 +79,7 @@ All actions are SHA-pinned to verified commits. Current pins:
 
 ## Status
 
-Maintained by [Lufox Digital GmbH](https://github.com/netresearch), proposed for adoption by the TYPO3-Documentation organization.
+Maintained by [Lufox Digital GmbH](https://github.com/lufox-digital), proposed for adoption by the TYPO3-Documentation organization.
 
 ## License
 
